@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Circuit | Магазин компьютерной техники</title>
+  <meta
+    name="description"
+    content="Неоновый магазин компьютерной техники с асимметричным layout, ярким каталогом и адаптивной витриной."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient--pink"></div>
+  <div class="ambient ambient--cyan"></div>
+
+  <div class="app-shell">
+    <aside class="control-rail">
+      <div class="rail-panel">
+        <a href="#home" class="logo">NEON<span>CIRCUIT</span></a>
+        <p class="rail-text">
+          Неоновая витрина компьютерной техники.
+          Сделано как tech‑showroom, а не как типовой магазин.
+        </p>
+
+        <nav class="rail-menu">
+          <a href="#home">Главный экран</a>
+          <a href="#catalog">Каталог</a>
+          <a href="#signal">Хиты и офферы</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+
+        <div class="rail-chip-list">
+          <span>RGB builds</span>
+          <span>4K gaming</span>
+          <span>creator gear</span>
+        </div>
+
+        <a href="#catalog" class="btn btn-primary">Открыть витрину</a>
+      </div>
+    </aside>
+
+    <main class="content-stage">
+      <section class="launchpad" id="home">
+        <div class="launch-grid">
+          <article class="panel panel--hero">
+            <span class="eyebrow">next level hardware / showroom layout</span>
+            <h1>Магазин техники с layout, который не похож на остальные сайты в проекте</h1>
+            <p class="lead">
+              Вместо обычного hero в две колонки здесь собрана техно‑сцена:
+              большая стартовая панель, боковой spotlight, нижний data‑strip и асимметричная каталог‑сетка.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#catalog" class="btn btn-primary">Смотреть товары</a>
+              <a href="#signal" class="btn btn-outline">Горячие предложения</a>
+            </div>
+
+            <div class="hero-strip">
+              <div>
+                <strong>240+</strong>
+                <span>товаров</span>
+              </div>
+              <div>
+                <strong>48h</strong>
+                <span>доставка по РФ</span>
+              </div>
+              <div>
+                <strong>24/7</strong>
+                <span>поддержка</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel panel--spotlight">
+            <div class="spotlight-media">
+              <img
+                src="images/hero-pc-rig.png"
+                alt="Игровой компьютер с неоновой подсветкой"
+                class="spotlight-image spotlight-image--full"
+              />
+            </div>
+
+            <div class="spotlight-copy">
+              <span class="card-label">Spotlight build</span>
+              <h2>Oblivion Core X</h2>
+              <p>RTX 5090, жидкостное охлаждение и стеклянный корпус с чистой ARGB‑архитектурой.</p>
+            </div>
+          </article>
+
+          <article class="panel panel--signal">
+            <span class="card-label">Визуальный акцент</span>
+            <p>
+              Layout сделан в другой стилистике, отличной от других работ в портфоли.
+            </p>
+          </article>
+
+          <article class="panel panel--mini">
+            <span class="card-label">В наличии</span>
+            <strong>Gaming PCs / GPUs / monitors / setup gear</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="catalog-zone" id="catalog">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">catalog matrix</span>
+            <h2>Каталог в bento‑сетке</h2>
+          </div>
+
+          <div class="filter-row">
+            <button class="filter-btn active" type="button" data-filter="all">Все</button>
+            <button class="filter-btn" type="button" data-filter="pc">ПК</button>
+            <button class="filter-btn" type="button" data-filter="laptop">Ноутбуки</button>
+            <button class="filter-btn" type="button" data-filter="gpu">Видеокарты</button>
+            <button class="filter-btn" type="button" data-filter="setup">Сетап</button>
+          </div>
+        </div>
+
+        <div class="catalog-matrix" id="productsGrid">
+          <article class="product-card product-card--wide" data-category="pc">
+            <span class="product-tag">Gaming PC</span>
+            <div class="product-layout">
+              <div class="product-visual">
+                <img
+                  src="images/product-pc-neon-x9.png"
+                  alt="Игровой компьютер Neon X9"
+                  class="product-image product-image--showcase"
+                />
+              </div>
+
+              <div class="product-body">
+                <h3>Neon X9 Tower</h3>
+                <p>Максимально заметная сборка под ультра‑настройки, стримы и 3D‑рендер.</p>
+                <ul class="spec-list">
+                  <li>Ryzen 9 / RTX 5080</li>
+                  <li>32 GB DDR5 / 2 TB SSD</li>
+                  <li>панорамное стекло + ARGB</li>
+                </ul>
+                <div class="product-footer">
+                  <strong>от 189 990 ₽</strong>
+                  <button class="btn btn-primary buy-btn" type="button" data-product="Neon X9 Tower">Купить</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="laptop">
+            <span class="product-tag">Laptop</span>
+            <img
+              src="images/product-laptop-volt-15.png"
+              alt="Игровой ноутбук Volt 15"
+              class="product-image"
+            />
+            <h3>Volt 15 Pro</h3>
+            <p>Тонкий игровой ноутбук для работы, монтажа и высокой частоты кадров.</p>
+            <ul class="spec-list">
+              <li>Intel Core Ultra 9</li>
+              <li>RTX 5070 Laptop</li>
+              <li>240 Hz / 2.5K экран</li>
+            </ul>
+            <div class="product-footer">
+              <strong>от 164 990 ₽</strong>
+              <button class="btn btn-primary buy-btn" type="button" data-product="Volt 15 Pro">Купить</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="gpu">
+            <span class="product-tag">GPU</span>
+            <img
+              src="images/product-gpu-pulse-5090.png"
+              alt="Видеокарта Pulse RTX 5090"
+              class="product-image"
+            />
+            <h3>Pulse RTX 5090</h3>
+            <p>Максимальная производительность, трассировка лучей и запас мощности на годы.</p>
+            <ul class="spec-list">
+              <li>32 GB GDDR7</li>
+              <li>DLSS / Ray Tracing</li>
+              <li>3‑вентиляторное охлаждение</li>
+            </ul>
+            <div class="product-footer">
+              <strong>от 239 990 ₽</strong>
+              <button class="btn btn-primary buy-btn" type="button" data-product="Pulse RTX 5090">Купить</button>
+            </div>
+          </article>
+
+          <article class="product-card product-card--monitor" data-category="setup">
+            <span class="product-tag">Monitor</span>
+            <img
+              src="images/product-monitor-aura-34.png"
+              alt="Широкий монитор Aura 34"
+              class="product-image"
+            />
+            <div class="monitor-copy">
+              <h3>Aura 34 Curved</h3>
+              <p>Изогнутый монитор для полного погружения в игры и рабочие проекты.</p>
+              <ul class="spec-list">
+                <li>34" / 3440x1440</li>
+                <li>180 Hz / 1 ms</li>
+                <li>HDR + ambient glow</li>
+              </ul>
+              <div class="product-footer">
+                <strong>от 69 990 ₽</strong>
+                <button class="btn btn-primary buy-btn" type="button" data-product="Aura 34 Curved">Купить</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="setup">
+            <span class="product-tag">Keyboard</span>
+            <img
+              src="images/product-keyboard-flux-rgb.png"
+              alt="Механическая клавиатура Flux RGB"
+              class="product-image"
+            />
+            <h3>Flux RGB Keyboard</h3>
+            <p>Механика с яркой подсветкой, hot‑swap свитчами и алюминиевой рамой.</p>
+            <ul class="spec-list">
+              <li>RGB zones / USB‑C</li>
+              <li>hot‑swap switches</li>
+              <li>quiet fast response</li>
+            </ul>
+            <div class="product-footer">
+              <strong>от 12 990 ₽</strong>
+              <button class="btn btn-primary buy-btn" type="button" data-product="Flux RGB Keyboard">Купить</button>
+            </div>
+          </article>
+
+          <article class="product-card product-card--stream" data-category="pc">
+            <span class="product-tag">Streaming PC</span>
+            <img
+              src="images/product-stream-rig-s8.png"
+              alt="Стриминговый компьютер Stream Rig S8"
+              class="product-image product-image--stream"
+            />
+            <h3>Stream Rig S8</h3>
+            <p>Готовая стримерская машина для OBS, монтажа и многозадачности.</p>
+            <ul class="spec-list">
+              <li>Ryzen 7 / RTX 4070 Super</li>
+              <li>32 GB RAM</li>
+              <li>тихое охлаждение</li>
+            </ul>
+            <div class="product-footer">
+              <strong>от 129 990 ₽</strong>
+              <button class="btn btn-primary buy-btn" type="button" data-product="Stream Rig S8">Купить</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="signal-deck" id="signal">
+        <div class="signal-grid">
+          <article class="panel panel--offer">
+            <span class="card-label">Live signal</span>
+            <h2>Сейчас в фокусе</h2>
+            <div class="ticker-box" id="featuredTicker">
+              <span>Выбранный товар</span>
+              <strong>Neon X9 Tower</strong>
+            </div>
+          </article>
+
+          <article class="panel panel--offer">
+            <span class="card-label">Почему layout другой</span>
+            <p>
+              Здесь нет типовой сетки из одинаковых карточек секция за секцией.
+              Основной ритм строится на крупной bento‑матрице, rail‑навигации и разноразмерных панелях.
+            </p>
+          </article>
+
+          <article class="panel panel--offer">
+            <span class="card-label">Преимущество</span>
+            <p>Кнопки, заголовки и цифры светятся; товары оформлены как премиальные блоки витрины.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-deck" id="contact">
+        <div class="contact-grid">
+          <article class="panel panel--contact">
+            <span class="eyebrow">contact node</span>
+            <h2>Готово под продажу и под замену на твои изображения</h2>
+            <p>
+              Добавь реальные фото товаров в папку `images`, оставь те же имена из комментариев
+              и у тебя будет полностью кастомная неоновая витрина.
+            </p>
+          </article>
+
+          <article class="panel panel--contact panel--links">
+            <a href="mailto:sales@neoncircuit.ru">sales@neoncircuit.ru</a>
+            <a href="tel:+79999999999">+7 (999) 999-99-99</a>
+            <a href="#">Telegram / WhatsApp</a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
